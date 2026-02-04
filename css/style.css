@@ -1,0 +1,17 @@
+button{
+    background-color: yellow;
+    border: 1px solid black;
+    padding: 0 10px;
+}
+
+table,td,th{
+    border: 1px solid black;
+  border-collapse: collapse;
+  padding: 4px 8px;
+}
+
+.delete-task-btn{
+    background-color: red;
+    color: white;
+    padding: 0 5px;
+}

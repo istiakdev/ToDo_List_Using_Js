@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/output.css" />
+<link rel="stylesheet" href="css/style.css">
+    <title>ToDo List</title>
+  </head>
+  <body>
+    <div class="container m-auto">
+      <h1 class="text-teal-500 font-bold text-2xl mt-4 text-center">
+        JavaScript ToDo List
+      </h1>
+<div class="text-red-600 text-[15px] hidden" id="errorBox">Task Can Not Be Blank..!</div>
+      <form class="mt-5 flex items-center" id="taskForm">
+        <textarea
+          placeholder="Add Your Task"
+          class="placeholder:text-gray-500 border border-cyan-300 pb-20 outline-0 px-2"
+          id="taskInput"
+        ></textarea>
+        <button class="px-2 py-2 rounded-sm !bg-[#00FFFF] font-bold ml-2">
+          Add Task
+        </button>
+      </form>
+
+      <table class=" mt-5 w-[500px]">
+        <thead class="bg-[#00FFFF]">
+          <tr>
+            <th class="">Task</th>
+            <th class="">Status</th>
+            <th class="">Actions</th>
+          </tr>
+        </thead>
+
+        <tbody id="taskTableBody">
+          <tr>
+            <td class="">Reading a book</td>
+            <td class="">Completed</td>
+            <td class="">Delete</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
+
+
